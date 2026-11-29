@@ -104,24 +104,10 @@
       "type": "image"
     }
   ],
-  "anymatix/rooftop-wind.json": [
-    {
-      "item": "085b0d68-359c-4d42-9984-b1858a2d13bc",
-      "hash": "1ecfcea1ae41a6fa2ba5d736f7474640c627ec7648e790fb917a861a2b0873c5",
-      "type": "image"
-    }
-  ],
   "anymatix/studio-shadow.json": [
     {
       "item": "4e18e780-ec2e-4c98-a279-986a448ef678",
       "hash": "1e03f9d40163c2d5e3a2dce44d8832293ae2f703826f3ba570610d2c62616d4b",
-      "type": "image"
-    }
-  ],
-  "anymatix/tailor-s-shop.json": [
-    {
-      "item": "9d3f74b5-bb01-41f9-90b8-a092797ce531",
-      "hash": "d591136b98f76098d076ee83b01899953504c7f5f636bb16abe6e11c91641b7b",
       "type": "image"
     }
   ]
