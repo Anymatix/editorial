@@ -30,7 +30,8 @@
           }
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 1
     },
     "88fbca25-03a0-41c7-9c63-0d877be39a8b": {
       "name": "Text Encoder",
@@ -47,7 +48,8 @@
           "type": "url/text_encoders"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 2
     },
     "d192b22f-41bd-491a-b9d7-46be36f69a46": {
       "name": "Fetch Text Encoder",
@@ -59,7 +61,8 @@
           "url": "88fbca25-03a0-41c7-9c63-0d877be39a8b"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 3
     },
     "2010c1a3-5f33-4f0c-bf45-ad09ccf8d272": {
       "name": "Text Encoder Kind",
@@ -71,7 +74,8 @@
           "type": "cliptype"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 4
     },
     "b70aa29e-9a73-469b-bf0d-69df1b069705": {
       "name": "Load Text Encoder",
@@ -84,7 +88,8 @@
           "type": "2010c1a3-5f33-4f0c-bf45-ad09ccf8d272"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 5
     },
     "7b041e4c-ee1b-420f-811b-90438cb5d874": {
       "name": "VAE",
@@ -101,7 +106,8 @@
           "type": "url/vae"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 6
     },
     "81477f57-c892-4d91-ad5b-df0dcbf74041": {
       "name": "Fetch VAE",
@@ -113,7 +119,8 @@
           "url": "7b041e4c-ee1b-420f-811b-90438cb5d874"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 7
     },
     "077ec6e4-d621-4e08-b3cf-44396154cb2c": {
       "name": "Load VAE",
@@ -125,7 +132,8 @@
           "vae_name": "81477f57-c892-4d91-ad5b-df0dcbf74041"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 8
     },
     "c557cf37-f678-4b8a-bb25-ae556e5fb83c": {
       "name": "Prompt",
@@ -133,11 +141,12 @@
       "description": "Describe the image to create.",
       "expression": {
         "value": {
-          "immediate": "A young man in an oversized grey wool coat seated on a bench in an empty white art gallery, soft skylight from above, quiet minimal editorial photograph, lots of negative space.",
+          "immediate": "A man in an oversized grey wool coat seated on a bench in an empty white art gallery, soft skylight from above, quiet minimal editorial photograph, lots of negative space.",
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 9
     },
     "f0a9dc54-0e0f-41e2-9ecd-54e104394e21": {
       "name": "Trigger Words",
@@ -150,7 +159,8 @@
           "replace": "c9e4b5ab-2287-408c-a27f-e3a9b8bcc6fc"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 10
     },
     "1ed505d4-456d-4c1a-95fb-bdc7b46e9721": {
       "name": "Prompt with Trigger Words",
@@ -163,7 +173,8 @@
           "second": "2f21a4f5-872d-45fd-a609-cf908aef3b1f"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 11
     },
     "be290e11-afa4-4497-b115-081a0bc5f879": {
       "name": "Selected Prompt",
@@ -177,7 +188,8 @@
           "on_true": "1ed505d4-456d-4c1a-95fb-bdc7b46e9721"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 12
     },
     "02aa111b-d41d-491a-a3bd-efb20d61b942": {
       "name": "Encode Prompt",
@@ -190,7 +202,8 @@
           "clip": "b70aa29e-9a73-469b-bf0d-69df1b069705"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 13
     },
     "d3e50aef-4678-4cb3-a144-d73bfe674321": {
       "name": "Conditioning Zero Out",
@@ -202,7 +215,8 @@
           "conditioning": "02aa111b-d41d-491a-a3bd-efb20d61b942"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 14
     },
     "c447445f-aaf9-4d4b-adbf-dd8d93be1660": {
       "name": "Model",
@@ -219,7 +233,8 @@
           "type": "url/diffusion_model"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 15
     },
     "b7694e88-ed48-4951-bb7f-75d04e439ae6": {
       "name": "Fetch Model",
@@ -231,7 +246,8 @@
           "url": "c447445f-aaf9-4d4b-adbf-dd8d93be1660"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 16
     },
     "7955880f-62ba-4a71-9f69-817f0f37f437": {
       "name": "Load Model",
@@ -243,7 +259,8 @@
           "unet_name": "b7694e88-ed48-4951-bb7f-75d04e439ae6"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 17
     },
     "5f31c52f-98a4-4668-aa1b-3c4d6d1bbd9c": {
       "name": "Style LoRA",
@@ -258,7 +275,8 @@
           "type": "boolean"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 18
     },
     "4c8e3b90-03ba-4562-9365-89ef04a911f0": {
       "name": "Style LoRA URL",
@@ -276,7 +294,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 19
     },
     "528f2405-3cff-4aa8-802e-76a93c35e367": {
       "name": "Style Strength",
@@ -288,7 +307,8 @@
           "type": "strength"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 20
     },
     "c9e4b5ab-2287-408c-a27f-e3a9b8bcc6fc": {
       "name": "Replace trigger words",
@@ -300,7 +320,8 @@
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 21
     },
     "6f33c4a2-61fa-4b01-86e2-e90334852c03": {
       "name": "Fetch Style LoRA",
@@ -312,7 +333,8 @@
           "url": "4c8e3b90-03ba-4562-9365-89ef04a911f0"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 22
     },
     "74e2a589-c81f-48c8-a944-9c95d2163c1f": {
       "name": "Apply Style LoRA",
@@ -326,7 +348,8 @@
           "strength_model": "528f2405-3cff-4aa8-802e-76a93c35e367"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 23
     },
     "096ed065-04ad-408f-8215-22bdf4b625e3": {
       "name": "Selected Model",
@@ -340,7 +363,8 @@
           "on_true": "74e2a589-c81f-48c8-a944-9c95d2163c1f"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 24
     },
     "0a048686-49b4-4ddc-9d4d-11b70ce5b41a": {
       "name": "Batch Size",
@@ -352,7 +376,8 @@
           "type": "count"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 25
     },
     "87342c1e-c826-4255-9f6f-6691857dceab": {
       "name": "Empty Latent Image",
@@ -372,7 +397,8 @@
           "batch_size": "0a048686-49b4-4ddc-9d4d-11b70ce5b41a"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 26
     },
     "d8fe0102-3f14-4734-9957-62d0e7558554": {
       "name": "Seed",
@@ -384,7 +410,8 @@
           "type": "seed"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 27
     },
     "f0cf726f-536d-4d96-94e8-50b813339ad8": {
       "name": "Steps",
@@ -396,7 +423,8 @@
           "type": "count"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 28
     },
     "3d652dd7-ce07-4857-904d-ee0f4d5dbfbe": {
       "name": "Guidance",
@@ -408,7 +436,8 @@
           "type": "cfg"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 29
     },
     "5c5f3557-9ff2-4a1f-823e-49b9ffeffb52": {
       "name": "Sampler",
@@ -420,7 +449,8 @@
           "type": "sampler"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 30
     },
     "627d3916-586c-4609-bf44-109f44a6e0a4": {
       "name": "Scheduler",
@@ -432,7 +462,8 @@
           "type": "scheduler"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 31
     },
     "19845a70-2c7b-4c87-94bf-00310cbef392": {
       "name": "Denoise",
@@ -444,7 +475,8 @@
           "type": "strength"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 32
     },
     "f51b1d93-055a-48ec-9df0-447554d03f08": {
       "name": "Sample Latents",
@@ -465,7 +497,8 @@
           "denoise": "19845a70-2c7b-4c87-94bf-00310cbef392"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 33
     },
     "b7c9aba4-2ec4-401a-b535-bb661256acf9": {
       "name": "Image",
@@ -479,7 +512,8 @@
           "vae": "077ec6e4-d621-4e08-b3cf-44396154cb2c"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 34
     },
     "48c08338-aa87-4974-81d9-708c9673ce9d": {
       "name": "Enhance Prompt",
@@ -494,7 +528,8 @@
           "type": "boolean"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 35
     },
     "3fff19ac-b9db-4586-98a3-e7bbdf4ab62e": {
       "name": "Enhance Instructions",
@@ -506,7 +541,8 @@
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 36
     },
     "6454d9bc-0de1-4597-8566-3ad3098c360b": {
       "name": "Enhance Separator",
@@ -517,7 +553,8 @@
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 37
     },
     "c36c40ce-356c-4596-81d7-a4a905b1255f": {
       "name": "Enhance Input",
@@ -531,7 +568,8 @@
           "delimiter": "6454d9bc-0de1-4597-8566-3ad3098c360b"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 38
     },
     "71a3ebd8-7a8f-47bc-a8ab-bcdf21b376d6": {
       "name": "Enhance Length",
@@ -543,7 +581,8 @@
           "type": "count"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 39
     },
     "71cd5cc4-ab98-4904-835e-4730dbefebdd": {
       "name": "Enhance Thinking",
@@ -554,7 +593,8 @@
           "type": "boolean"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 40
     },
     "c8696af5-35e5-45b4-b40b-9367b3923f17": {
       "name": "Enhance Sampling",
@@ -565,7 +605,8 @@
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 41
     },
     "20b90fc2-718c-43b2-84e5-a98dd60bf6be": {
       "name": "Enhanced Prompt",
@@ -581,7 +622,8 @@
           "sampling_mode": "c8696af5-35e5-45b4-b40b-9367b3923f17"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 42
     },
     "2f21a4f5-872d-45fd-a609-cf908aef3b1f": {
       "name": "Prompt Used",
@@ -601,7 +643,8 @@
           }
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 43
     },
     "0283d4f4-8400-40c0-8629-09d0df7d3a47": {
       "name": "Style LoRA: dotmatrix",
@@ -619,7 +662,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 44
     },
     "47b3873d-1cdb-4ae7-9fa1-f4a7e885b30d": {
       "name": "Style LoRA: kidsdrawing",
@@ -637,7 +681,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 45
     },
     "9494b455-509a-4851-8b6f-5f71f45b1ee3": {
       "name": "Style LoRA: neondrip",
@@ -655,7 +700,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 46
     },
     "00418bad-cfbf-4417-928c-2de45d491739": {
       "name": "Style LoRA: rainywindow",
@@ -673,7 +719,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 47
     },
     "33874a64-d879-44e9-bd8e-91b83f6fe74b": {
       "name": "Style LoRA: retroanime",
@@ -691,7 +738,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 48
     },
     "daf38f5c-a42c-40f5-9ef8-16cd8bd30e4c": {
       "name": "Style LoRA: softwatercolor",
@@ -709,7 +757,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 49
     },
     "3723fe12-6eee-45bd-a0af-d028a9626a16": {
       "name": "Style LoRA: sunsetblur",
@@ -727,7 +776,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 50
     },
     "eb3701e3-3995-4864-aa89-c4b3f8afbe13": {
       "name": "Style LoRA: vintagetarot",
@@ -745,7 +795,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 51
     },
     "542394e5-63d9-4351-b091-570ff9cb76f2": {
       "name": "Image",
@@ -759,7 +810,8 @@
           "image": "b7c9aba4-2ec4-401a-b535-bb661256acf9"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 52
     }
   },
   "name": "Gallery white",
@@ -773,7 +825,7 @@
   "mainTag": "library",
   "default": false,
   "collapsed": true,
-  "mtime": 1795851562071,
+  "mtime": 1795979333799,
   "external": true,
   "sortMtime": 1795851502074
 }

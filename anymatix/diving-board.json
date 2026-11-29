@@ -141,7 +141,7 @@
       "description": "Describe the image to create.",
       "expression": {
         "value": {
-          "immediate": "An editorial of a handsome young man in swim shorts standing on a diving board above a turquoise pool, athletic build, a mid-century villa behind him, bright sun.",
+          "immediate": "An editorial of a handsome man in swim shorts standing on a diving board above a turquoise pool, athletic build, a mid-century villa behind him, bright sun.",
           "type": "text"
         }
       },
@@ -406,7 +406,7 @@
       "description": "Controls random variation.",
       "expression": {
         "value": {
-          "immediate": "2960354695",
+          "immediate": "20261129",
           "type": "seed"
         }
       },
@@ -825,7 +825,7 @@
   "mainTag": "library",
   "default": false,
   "collapsed": true,
-  "mtime": 1795950266119,
+  "mtime": 1795979408366,
   "external": true,
   "sortMtime": 1795950253677
 }

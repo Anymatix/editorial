@@ -141,7 +141,7 @@
       "description": "Describe the image to create.",
       "expression": {
         "value": {
-          "immediate": "A beauty editorial of a curvy young woman in a satin slip dress with bare shoulders, seated on a stone bench in a summer garden, morning light, close framing.",
+          "immediate": "A beauty editorial of a pretty curvy woman in a satin slip dress with bare shoulders, seated on a stone bench in a summer garden, morning light, close framing.",
           "type": "text"
         }
       },
@@ -825,7 +825,7 @@
   "mainTag": "library",
   "default": false,
   "collapsed": true,
-  "mtime": 1795950259415,
+  "mtime": 1795979389394,
   "external": true,
   "sortMtime": 1795950247015
 }

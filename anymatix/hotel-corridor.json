@@ -30,7 +30,8 @@
           }
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 1
     },
     "4d7ee981-ad43-4a8b-b55a-1f800046ed13": {
       "name": "Text Encoder",
@@ -47,7 +48,8 @@
           "type": "url/text_encoders"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 2
     },
     "ecb56bf3-f0b0-4557-8359-4039b36f2562": {
       "name": "Fetch Text Encoder",
@@ -59,7 +61,8 @@
           "url": "4d7ee981-ad43-4a8b-b55a-1f800046ed13"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 3
     },
     "4a99528f-ba54-44a3-bf0a-e97519be1f14": {
       "name": "Text Encoder Kind",
@@ -71,7 +74,8 @@
           "type": "cliptype"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 4
     },
     "a7621d1a-ad1d-486a-9ae7-73938b1b11d9": {
       "name": "Load Text Encoder",
@@ -84,7 +88,8 @@
           "type": "4a99528f-ba54-44a3-bf0a-e97519be1f14"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 5
     },
     "000c24d9-6ea1-46e8-91a0-c87b60a73bd6": {
       "name": "VAE",
@@ -101,7 +106,8 @@
           "type": "url/vae"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 6
     },
     "3aa4777c-88a2-41f3-a521-56fb0db72a2f": {
       "name": "Fetch VAE",
@@ -113,7 +119,8 @@
           "url": "000c24d9-6ea1-46e8-91a0-c87b60a73bd6"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 7
     },
     "9fa8dcb4-2a02-46f8-a28f-1a25ab02b3de": {
       "name": "Load VAE",
@@ -125,7 +132,8 @@
           "vae_name": "3aa4777c-88a2-41f3-a521-56fb0db72a2f"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 8
     },
     "0a2b201d-2f29-46c6-9807-62dd33718206": {
       "name": "Prompt",
@@ -133,11 +141,12 @@
       "description": "Describe the image to create.",
       "expression": {
         "value": {
-          "immediate": "An editorial fashion photograph of a young man in a burgundy velvet suit walking down a long hotel corridor with patterned carpet, warm sconce light, symmetrical composition, 35mm.",
+          "immediate": "An editorial fashion photograph of a handsome man in a burgundy velvet suit walking down a long hotel corridor with patterned carpet, warm sconce light, symmetrical composition, 35mm.",
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 9
     },
     "f15a9f42-ba8e-4e87-97f2-cb710bcc894a": {
       "name": "Trigger Words",
@@ -150,7 +159,8 @@
           "replace": "c4746e52-dbd0-4632-bf85-709d280e3864"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 10
     },
     "76439925-21bb-420a-92cc-581f71fa5a0f": {
       "name": "Prompt with Trigger Words",
@@ -163,7 +173,8 @@
           "second": "6da7462d-fd94-4046-b72b-d0be6d3c5362"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 11
     },
     "0ce1683e-38f0-44c2-b829-1879b19c62bb": {
       "name": "Selected Prompt",
@@ -177,7 +188,8 @@
           "on_true": "76439925-21bb-420a-92cc-581f71fa5a0f"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 12
     },
     "4dd0938c-257c-4153-96ec-e8441dc52805": {
       "name": "Encode Prompt",
@@ -190,7 +202,8 @@
           "clip": "a7621d1a-ad1d-486a-9ae7-73938b1b11d9"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 13
     },
     "7e7a46dd-e766-4f33-8395-665c3135c58b": {
       "name": "Conditioning Zero Out",
@@ -202,7 +215,8 @@
           "conditioning": "4dd0938c-257c-4153-96ec-e8441dc52805"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 14
     },
     "b1d4598e-9c20-4da4-b77c-8fa5921efe14": {
       "name": "Model",
@@ -219,7 +233,8 @@
           "type": "url/diffusion_model"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 15
     },
     "ccb3f5f1-a6ce-4de0-b55e-6f4c220ebfe7": {
       "name": "Fetch Model",
@@ -231,7 +246,8 @@
           "url": "b1d4598e-9c20-4da4-b77c-8fa5921efe14"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 16
     },
     "8fc0b0ab-3844-4494-852f-994fd41cc0eb": {
       "name": "Load Model",
@@ -243,7 +259,8 @@
           "unet_name": "ccb3f5f1-a6ce-4de0-b55e-6f4c220ebfe7"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 17
     },
     "d563a173-9eb6-40b3-8337-237bb1a4e8e1": {
       "name": "Style LoRA",
@@ -258,7 +275,8 @@
           "type": "boolean"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 18
     },
     "d2034213-7764-4f52-bfab-427d98f17910": {
       "name": "Style LoRA URL",
@@ -276,7 +294,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 19
     },
     "825466cb-745b-493c-8210-473460876c39": {
       "name": "Style Strength",
@@ -288,7 +307,8 @@
           "type": "strength"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 20
     },
     "c4746e52-dbd0-4632-bf85-709d280e3864": {
       "name": "Replace trigger words",
@@ -300,7 +320,8 @@
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 21
     },
     "4b646e5a-0f07-4e2f-a400-c3c7ccf4681e": {
       "name": "Fetch Style LoRA",
@@ -312,7 +333,8 @@
           "url": "d2034213-7764-4f52-bfab-427d98f17910"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 22
     },
     "3969754b-8b65-4129-93aa-80df80325b68": {
       "name": "Apply Style LoRA",
@@ -326,7 +348,8 @@
           "strength_model": "825466cb-745b-493c-8210-473460876c39"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 23
     },
     "79f904d9-ce76-4a13-91fb-5493657ff3f3": {
       "name": "Selected Model",
@@ -340,7 +363,8 @@
           "on_true": "3969754b-8b65-4129-93aa-80df80325b68"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 24
     },
     "b18e6f43-78d6-42d7-9398-1b853aea64ff": {
       "name": "Batch Size",
@@ -352,7 +376,8 @@
           "type": "count"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 25
     },
     "65caaa51-bff3-4874-a5ec-2e7041f913a6": {
       "name": "Empty Latent Image",
@@ -372,7 +397,8 @@
           "batch_size": "b18e6f43-78d6-42d7-9398-1b853aea64ff"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 26
     },
     "dd6ca871-63dd-4d90-8cb1-9e7cfbcfc5a0": {
       "name": "Seed",
@@ -384,7 +410,8 @@
           "type": "seed"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 27
     },
     "a0a4e8dd-bec0-46fa-8051-150131c5a70b": {
       "name": "Steps",
@@ -396,7 +423,8 @@
           "type": "count"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 28
     },
     "670dc6e3-4a20-47c5-9703-2d4aebdcc774": {
       "name": "Guidance",
@@ -408,7 +436,8 @@
           "type": "cfg"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 29
     },
     "d774f545-2593-4ea7-8bb7-e3f03f6bed38": {
       "name": "Sampler",
@@ -420,7 +449,8 @@
           "type": "sampler"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 30
     },
     "65951c96-6b7e-4c17-8d4e-c83ffaf45eb8": {
       "name": "Scheduler",
@@ -432,7 +462,8 @@
           "type": "scheduler"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 31
     },
     "9d803fe8-1a07-424f-af40-4c416f6df926": {
       "name": "Denoise",
@@ -444,7 +475,8 @@
           "type": "strength"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 32
     },
     "51e82c9b-cbb3-4527-8736-b9fbfac76bac": {
       "name": "Sample Latents",
@@ -465,7 +497,8 @@
           "denoise": "9d803fe8-1a07-424f-af40-4c416f6df926"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 33
     },
     "b0f8d210-7e91-41e9-8b86-27a9ba42d02d": {
       "name": "Image",
@@ -479,7 +512,8 @@
           "vae": "9fa8dcb4-2a02-46f8-a28f-1a25ab02b3de"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 34
     },
     "0df9673d-ba88-4c0a-a746-cbdac4c784ba": {
       "name": "Enhance Prompt",
@@ -494,7 +528,8 @@
           "type": "boolean"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 35
     },
     "7f95001f-8fb2-4290-8b13-c32c3018386f": {
       "name": "Enhance Instructions",
@@ -506,7 +541,8 @@
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 36
     },
     "51c65159-dbe7-4c63-9365-b767282a28b9": {
       "name": "Enhance Separator",
@@ -517,7 +553,8 @@
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 37
     },
     "d54fd9a6-7f3c-452f-8087-09b6597894cb": {
       "name": "Enhance Input",
@@ -531,7 +568,8 @@
           "delimiter": "51c65159-dbe7-4c63-9365-b767282a28b9"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 38
     },
     "3ddb10b5-de88-434b-8cc1-3955c31452b9": {
       "name": "Enhance Length",
@@ -543,7 +581,8 @@
           "type": "count"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 39
     },
     "ff2a012b-5de4-4ef2-8de3-a57521662a16": {
       "name": "Enhance Thinking",
@@ -554,7 +593,8 @@
           "type": "boolean"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 40
     },
     "4ad2fd6c-11d0-4d8e-a7ca-48a86d8035c3": {
       "name": "Enhance Sampling",
@@ -565,7 +605,8 @@
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 41
     },
     "d46b07a5-9e7f-40fa-bc32-e4c5e269c495": {
       "name": "Enhanced Prompt",
@@ -581,7 +622,8 @@
           "sampling_mode": "4ad2fd6c-11d0-4d8e-a7ca-48a86d8035c3"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 42
     },
     "6da7462d-fd94-4046-b72b-d0be6d3c5362": {
       "name": "Prompt Used",
@@ -601,7 +643,8 @@
           }
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 43
     },
     "68421808-6f37-4631-8740-cab1d1e5e74e": {
       "name": "Style LoRA: dotmatrix",
@@ -619,7 +662,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 44
     },
     "92b6dba1-4d72-4995-bc19-22a486f0856c": {
       "name": "Style LoRA: kidsdrawing",
@@ -637,7 +681,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 45
     },
     "aaf3b0e7-ed82-4d13-8d08-3653d2554095": {
       "name": "Style LoRA: neondrip",
@@ -655,7 +700,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 46
     },
     "e65924a5-b86c-484d-a109-cb3af27d4b92": {
       "name": "Style LoRA: rainywindow",
@@ -673,7 +719,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 47
     },
     "fc954e35-f356-4fa5-b7a1-66406a1f10c4": {
       "name": "Style LoRA: retroanime",
@@ -691,7 +738,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 48
     },
     "1d0043ca-bef6-410b-8e01-fe51f246ba93": {
       "name": "Style LoRA: softwatercolor",
@@ -709,7 +757,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 49
     },
     "2c237360-9fee-4ba5-9f24-d9f2841816a9": {
       "name": "Style LoRA: sunsetblur",
@@ -727,7 +776,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 50
     },
     "11da6696-16da-4ae9-ba96-8cb5b52e6da4": {
       "name": "Style LoRA: vintagetarot",
@@ -745,7 +795,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 51
     },
     "fc11a53b-5bc1-4045-ad6e-e35d06fcbb2c": {
       "name": "Image",
@@ -759,7 +810,8 @@
           "image": "b0f8d210-7e91-41e9-8b86-27a9ba42d02d"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 52
     }
   },
   "name": "Hotel corridor",
@@ -773,7 +825,7 @@
   "mainTag": "library",
   "default": false,
   "collapsed": true,
-  "mtime": 1795851516598,
+  "mtime": 1795979319649,
   "external": true,
   "sortMtime": 1795851481584
 }
