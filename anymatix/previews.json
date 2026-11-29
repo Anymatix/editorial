@@ -1,7 +1,10 @@
 {
   "anymatix/blue-velvet.json": "previews/blue-velvet.png",
+  "anymatix/concrete-pool.json": "previews/concrete-pool.png",
+  "anymatix/diving-board.json": "previews/diving-board.png",
   "anymatix/florist.json": "previews/florist.png",
   "anymatix/gallery-white.json": "previews/gallery-white.png",
+  "anymatix/garden-bench.json": "previews/garden-bench.png",
   "anymatix/golden-lace.json": "previews/golden-lace.png",
   "anymatix/hard-noon.json": "previews/hard-noon.png",
   "anymatix/hotel-corridor.json": "previews/hotel-corridor.png",
@@ -9,8 +12,7 @@
   "anymatix/market-morning.json": "previews/market-morning.png",
   "anymatix/morning-light.json": "previews/morning-light.png",
   "anymatix/neon-diner.json": "previews/neon-diner.png",
+  "anymatix/open-blazer.json": "previews/open-blazer.png",
   "anymatix/pool-edge.json": "previews/pool-edge.png",
-  "anymatix/rooftop-wind.json": "previews/rooftop-wind.png",
-  "anymatix/studio-shadow.json": "previews/studio-shadow.png",
-  "anymatix/tailor-s-shop.json": "previews/tailor-s-shop.png"
+  "anymatix/studio-shadow.json": "previews/studio-shadow.png"
 }

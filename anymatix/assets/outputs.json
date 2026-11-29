@@ -6,6 +6,20 @@
       "type": "image"
     }
   ],
+  "anymatix/concrete-pool.json": [
+    {
+      "item": "f0983136-e5bf-44f9-ae27-67915811dd00",
+      "hash": "ca91ac5d1a8f24cd8902a27b157ee1ecb3255081dc04ede70f042080b23c87d5",
+      "type": "image"
+    }
+  ],
+  "anymatix/diving-board.json": [
+    {
+      "item": "469adad0-3aeb-43a1-bc8f-b0080735147a",
+      "hash": "36d244f182b473a5689d8dbabaadab1915092d7f7816eee8f44248c6f01b4a60",
+      "type": "image"
+    }
+  ],
   "anymatix/florist.json": [
     {
       "item": "538ad6f4-34eb-4681-956c-2969893de430",
@@ -20,6 +34,13 @@
       "type": "image"
     }
   ],
+  "anymatix/garden-bench.json": [
+    {
+      "item": "c3ee13dd-1429-4b8f-9721-5c2b8139a514",
+      "hash": "3c596faf00c6953c3a1c8bd9350fa769352f7966b774557ac16dd58e09ad3b2d",
+      "type": "image"
+    }
+  ],
   "anymatix/golden-lace.json": [
     {
       "item": "a2ac4a47-8007-4e94-bd99-d740cb6cf8cf",
@@ -30,7 +51,7 @@
   "anymatix/hard-noon.json": [
     {
       "item": "29675bca-ed5a-4cdc-8c91-d7d616b3890b",
-      "hash": "c7ff02cb915fa945a4da764dd85cbcd208ba5897ef76c3202ca33b89a473a70d",
+      "hash": "1f268e3aafc29ec33d9e85e5d02600ece4be8d2b0aed7993ca7adbe1c12419fd",
       "type": "image"
     }
   ],
@@ -66,6 +87,13 @@
     {
       "item": "d50cf487-c810-44af-a2b7-746bc9df0987",
       "hash": "58005fafc4f949692125fe73e70e375fe10b5dd929b814c4df03ff8eef3aa9da",
+      "type": "image"
+    }
+  ],
+  "anymatix/open-blazer.json": [
+    {
+      "item": "f9bb60f2-f493-4197-b15b-ba0ad9ceb20c",
+      "hash": "04396a6d97b1c11911da21a44f78c4934eb13f41992e7c2b86f306990cb4f0d8",
       "type": "image"
     }
   ],
