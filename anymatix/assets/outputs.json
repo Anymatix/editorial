@@ -16,7 +16,7 @@
   "anymatix/diving-board.json": [
     {
       "item": "469adad0-3aeb-43a1-bc8f-b0080735147a",
-      "hash": "a4f32d985f2acf612ebf24dad6ced232c9c7bd6151617dfa8fd48baaa5997b3f",
+      "hash": "79ceca3b5669543ccd034136e0f90e444007786ab7a12b26f08b60bebfcec9ce",
       "type": "image"
     }
   ],
@@ -24,13 +24,6 @@
     {
       "item": "538ad6f4-34eb-4681-956c-2969893de430",
       "hash": "84a4927e6b34205fc59b156c9e188a372011fd9d183255087744d053c2f5e62d",
-      "type": "image"
-    }
-  ],
-  "anymatix/gallery-white.json": [
-    {
-      "item": "542394e5-63d9-4351-b091-570ff9cb76f2",
-      "hash": "a9fead3c47c2943587759704861f301fefeae40ebf0181d11d12859d77a4258e",
       "type": "image"
     }
   ],
