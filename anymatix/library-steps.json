@@ -18,19 +18,20 @@
           },
           "width": {
             "value": {
-              "immediate": "832",
+              "immediate": "1344",
               "type": "resolution"
             }
           },
           "height": {
             "value": {
-              "immediate": "1216",
+              "immediate": "2048",
               "type": "resolution"
             }
           }
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 1
     },
     "5c1fef64-c9b7-4128-acfd-8e57b9eb2cf5": {
       "name": "Text Encoder",
@@ -47,7 +48,8 @@
           "type": "url/text_encoders"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 2
     },
     "a4026a01-01aa-41dc-87ae-6c1ffcb14a70": {
       "name": "Fetch Text Encoder",
@@ -59,7 +61,8 @@
           "url": "5c1fef64-c9b7-4128-acfd-8e57b9eb2cf5"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 3
     },
     "f24cc0fa-4a32-4e73-930f-d4005ca148ec": {
       "name": "Text Encoder Kind",
@@ -71,7 +74,8 @@
           "type": "cliptype"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 4
     },
     "baeb1ddb-9e71-4abb-91a7-3db8abd5bc2f": {
       "name": "Load Text Encoder",
@@ -84,7 +88,8 @@
           "type": "f24cc0fa-4a32-4e73-930f-d4005ca148ec"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 5
     },
     "5fb558a8-7eda-4cf4-974e-f68ca34bc6d0": {
       "name": "VAE",
@@ -101,7 +106,8 @@
           "type": "url/vae"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 6
     },
     "ccfc6e79-b069-4732-b9a2-c1eaa2081d35": {
       "name": "Fetch VAE",
@@ -113,7 +119,8 @@
           "url": "5fb558a8-7eda-4cf4-974e-f68ca34bc6d0"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 7
     },
     "6d51d5fc-fb9c-4708-813c-e131e4233e46": {
       "name": "Load VAE",
@@ -125,7 +132,8 @@
           "vae_name": "ccfc6e79-b069-4732-b9a2-c1eaa2081d35"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 8
     },
     "923ebe99-1ee4-4a8b-9ab7-e39bdd6b4806": {
       "name": "Prompt",
@@ -137,7 +145,8 @@
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 9
     },
     "cab87843-40ff-450a-946d-7f05a1b6e573": {
       "name": "Trigger Words",
@@ -150,7 +159,8 @@
           "replace": "c0752426-1035-451e-a5fa-d67e738f0292"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 10
     },
     "96a312a3-c680-4b97-b2c5-f1b522095c9a": {
       "name": "Prompt with Trigger Words",
@@ -163,7 +173,8 @@
           "second": "c3cd36e1-ef46-4124-84b9-a90759c4d8ba"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 11
     },
     "0d575880-5d2a-4252-aad1-e02fc02d38a7": {
       "name": "Selected Prompt",
@@ -177,7 +188,8 @@
           "on_true": "96a312a3-c680-4b97-b2c5-f1b522095c9a"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 12
     },
     "dd6ffbbe-85fa-4c8b-ac96-1d4778588034": {
       "name": "Encode Prompt",
@@ -190,7 +202,8 @@
           "clip": "baeb1ddb-9e71-4abb-91a7-3db8abd5bc2f"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 13
     },
     "d34cc6dc-c69f-4bed-9e1c-7dc5497cacd7": {
       "name": "Conditioning Zero Out",
@@ -202,7 +215,8 @@
           "conditioning": "dd6ffbbe-85fa-4c8b-ac96-1d4778588034"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 14
     },
     "8cb4e05d-e531-49dd-8180-2a767286ad1c": {
       "name": "Model",
@@ -219,7 +233,8 @@
           "type": "url/diffusion_model"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 15
     },
     "d9a3fe1b-d6d4-4dbf-baff-2907bd40bd47": {
       "name": "Fetch Model",
@@ -231,7 +246,8 @@
           "url": "8cb4e05d-e531-49dd-8180-2a767286ad1c"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 16
     },
     "f691e3df-736c-40ef-b231-dbb2a842e983": {
       "name": "Load Model",
@@ -243,7 +259,8 @@
           "unet_name": "d9a3fe1b-d6d4-4dbf-baff-2907bd40bd47"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 17
     },
     "900f5e99-19fd-4a26-8817-ff3256a070e4": {
       "name": "Style LoRA",
@@ -258,7 +275,8 @@
           "type": "boolean"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 18
     },
     "ddc27143-34c5-495e-9564-d4dea0da51ef": {
       "name": "Style LoRA URL",
@@ -276,7 +294,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 19
     },
     "b8727118-ffca-4f01-9870-b68cb12b5c19": {
       "name": "Style Strength",
@@ -288,7 +307,8 @@
           "type": "strength"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 20
     },
     "c0752426-1035-451e-a5fa-d67e738f0292": {
       "name": "Replace trigger words",
@@ -300,7 +320,8 @@
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 21
     },
     "3607e516-dbac-43cd-8b79-3bc35c21f94d": {
       "name": "Fetch Style LoRA",
@@ -312,7 +333,8 @@
           "url": "ddc27143-34c5-495e-9564-d4dea0da51ef"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 22
     },
     "a4676e32-f46c-4662-89b9-a23e48361e95": {
       "name": "Apply Style LoRA",
@@ -326,7 +348,8 @@
           "strength_model": "b8727118-ffca-4f01-9870-b68cb12b5c19"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 23
     },
     "f68e069a-ab1d-42ca-be96-b9b84a8245b4": {
       "name": "Selected Model",
@@ -340,7 +363,8 @@
           "on_true": "a4676e32-f46c-4662-89b9-a23e48361e95"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 24
     },
     "859972e2-f9dc-4f0a-b0b3-8f2519101085": {
       "name": "Batch Size",
@@ -352,7 +376,8 @@
           "type": "count"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 25
     },
     "c827f82d-3a1a-40c8-be51-f45868eac90c": {
       "name": "Empty Latent Image",
@@ -372,7 +397,8 @@
           "batch_size": "859972e2-f9dc-4f0a-b0b3-8f2519101085"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 26
     },
     "610fb710-54b6-4ab3-8e9a-c81498462698": {
       "name": "Seed",
@@ -384,7 +410,8 @@
           "type": "seed"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 27
     },
     "c44519d4-a6d2-4ec0-bcc0-4a83ecc362d4": {
       "name": "Steps",
@@ -396,7 +423,8 @@
           "type": "count"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 28
     },
     "5ae1d3fe-b9b9-4155-805c-211a12a6d4e5": {
       "name": "Guidance",
@@ -408,7 +436,8 @@
           "type": "cfg"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 29
     },
     "7fc73275-bb49-4744-b6d1-873441371ab7": {
       "name": "Sampler",
@@ -420,7 +449,8 @@
           "type": "sampler"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 30
     },
     "1a4c2cec-6f98-4d76-b47a-a47984cef3f7": {
       "name": "Scheduler",
@@ -432,7 +462,8 @@
           "type": "scheduler"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 31
     },
     "ae73aee7-ff6f-40b5-a0f4-dfbdfa087f08": {
       "name": "Denoise",
@@ -444,7 +475,8 @@
           "type": "strength"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 32
     },
     "c4db964d-ba60-4d6a-8d6a-f99c3b770516": {
       "name": "Sample Latents",
@@ -465,7 +497,8 @@
           "denoise": "ae73aee7-ff6f-40b5-a0f4-dfbdfa087f08"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 33
     },
     "dbc9ff31-93b1-4fa2-9e82-dcc26a98f9f1": {
       "name": "Image",
@@ -479,7 +512,8 @@
           "vae": "6d51d5fc-fb9c-4708-813c-e131e4233e46"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 34
     },
     "506f4e79-f085-431b-83db-8b22ffd4a8fb": {
       "name": "Enhance Prompt",
@@ -494,7 +528,8 @@
           "type": "boolean"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 35
     },
     "b9b7abd3-9079-424f-af46-d2e4777f174f": {
       "name": "Enhance Instructions",
@@ -506,7 +541,8 @@
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 36
     },
     "8d7415c7-1ca0-4619-a584-313908fef216": {
       "name": "Enhance Separator",
@@ -517,7 +553,8 @@
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 37
     },
     "24fd631d-3b18-48bf-9a1f-c56e46fe0ee9": {
       "name": "Enhance Input",
@@ -531,7 +568,8 @@
           "delimiter": "8d7415c7-1ca0-4619-a584-313908fef216"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 38
     },
     "b7ea2d26-3aa2-458a-b8ad-1bd6f9d362d3": {
       "name": "Enhance Length",
@@ -543,7 +581,8 @@
           "type": "count"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 39
     },
     "445ce558-9bf7-4983-b5dd-2dea9d83fdd8": {
       "name": "Enhance Thinking",
@@ -554,7 +593,8 @@
           "type": "boolean"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 40
     },
     "a10b8ba7-aa61-42de-88f7-057b8c8e9c18": {
       "name": "Enhance Sampling",
@@ -565,7 +605,8 @@
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 41
     },
     "1d964419-1fef-4f49-bef7-06538615ff41": {
       "name": "Enhanced Prompt",
@@ -581,7 +622,8 @@
           "sampling_mode": "a10b8ba7-aa61-42de-88f7-057b8c8e9c18"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 42
     },
     "c3cd36e1-ef46-4124-84b9-a90759c4d8ba": {
       "name": "Prompt Used",
@@ -601,7 +643,8 @@
           }
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 43
     },
     "418cf0bc-9ff5-45bf-bd38-d2d1e854f7a6": {
       "name": "Style LoRA: dotmatrix",
@@ -619,7 +662,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 44
     },
     "8a95baa0-d2ff-41fb-aa66-a3fc7c0e91aa": {
       "name": "Style LoRA: kidsdrawing",
@@ -637,7 +681,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 45
     },
     "9416ebd3-b029-4bb5-b06f-747e6fb7f012": {
       "name": "Style LoRA: neondrip",
@@ -655,7 +700,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 46
     },
     "5ee26c4f-4a31-48be-a1db-8e294c2c7d5f": {
       "name": "Style LoRA: rainywindow",
@@ -673,7 +719,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 47
     },
     "126e00cd-3c78-4c1a-898c-a1664a8e2e45": {
       "name": "Style LoRA: retroanime",
@@ -691,7 +738,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 48
     },
     "0bc7ca07-d017-4167-8bdc-3b47c9fcb904": {
       "name": "Style LoRA: softwatercolor",
@@ -709,7 +757,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 49
     },
     "243dd5a1-9b84-40ac-9587-6af3196b5fb6": {
       "name": "Style LoRA: sunsetblur",
@@ -727,7 +776,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 50
     },
     "8ea6232f-7cfb-465f-ac78-ed05cb62f6c8": {
       "name": "Style LoRA: vintagetarot",
@@ -745,7 +795,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 51
     },
     "50a20acb-b460-4a2d-888b-223f85e51dbb": {
       "name": "Image",
@@ -759,7 +810,8 @@
           "image": "dbc9ff31-93b1-4fa2-9e82-dcc26a98f9f1"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 52
     }
   },
   "name": "Library steps",
@@ -773,7 +825,7 @@
   "mainTag": "library",
   "default": false,
   "collapsed": true,
-  "mtime": 1795851615683,
+  "mtime": 1796230489005,
   "external": true,
   "sortMtime": 1795851584300
 }
